@@ -6,6 +6,6 @@
  \____// ____/  
       /_/       
 
- Nodus 5.3.0 — © 2026 Benoit POULAIN — All rights reserved
+ Nodus 5.5.0 — © 2026 Benoit POULAIN — All rights reserved
 */
 .hero-inline-field{display:inline-flex;align-items:center;gap:var(--space-1-5);flex-wrap:wrap}.hero-inline-field .native-select{width:auto}.hero-banner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:var(--space-3);padding:var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius-lg);background:var(--color-bg-elevated);box-shadow:var(--shadow-md);animation:hero-banner-in var(--duration-slow) var(--ease-out)}.hero-banner-icon{color:var(--hero-accent,var(--color-primary))}.hero-banner.is-held{background:var(--color-bg-muted);box-shadow:none}.hero-banner.is-held .hero-banner-icon{color:var(--color-fg-muted)}@keyframes hero-banner-in{0%{transform:translateY(calc(-1 * var(--space-2)));opacity:0}}.hero-settings{display:flex;flex-direction:column}.hero-time{width:6.5rem}.hero-card--notif .hero-setting{padding-block:var(--space-1-5)}@media(prefers-reduced-motion:reduce){.hero-banner{animation:none}}
