@@ -6,6 +6,6 @@
  \____// ____/  
       /_/       
 
- Nodus 5.1.0 — © 2026 Benoit POULAIN — All rights reserved
+ Nodus 5.2.0 — © 2026 Benoit POULAIN — All rights reserved
 */
-.hero-which{width:auto}.hero-which,.hero-which :is(.field-control,.native-select){min-inline-size:0}.hero-which .native-select-input{inline-size:auto;max-inline-size:100%;min-inline-size:0}.hero-tracking{min-inline-size:0}.hero-eta{align-items:end;display:grid;gap:var(--space-3);grid-template-columns:minmax(0,1fr) auto}.hero-eta-label{align-items:center;display:flex;flex-wrap:wrap;gap:var(--space-1-5)}.hero-card-foot:has(.hero-which){container-type:inline-size}@container (width < 19rem){.hero-actions .btn>span:not(:has(svg)){block-size:1px;clip-path:inset(50%);inline-size:1px;overflow:hidden;position:absolute;white-space:nowrap}}
+.hero-which{width:auto}.hero-tracking,.hero-which,.hero-which .native-select-input,.hero-which :is(.field-control,.native-select){min-inline-size:0}.hero-which .native-select-input{inline-size:auto;max-inline-size:100%}.hero-eta{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:var(--space-3)}.hero-eta-label{display:flex;align-items:center;gap:var(--space-1-5);flex-wrap:wrap}.hero-card-foot:has(.hero-which){container-type:inline-size}@container (width < 19rem){.hero-actions .btn>span:not(:has(svg)){position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
