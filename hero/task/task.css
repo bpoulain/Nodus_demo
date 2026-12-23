@@ -6,6 +6,6 @@
  \____// ____/  
       /_/       
 
- Nodus 5.2.0 — © 2026 Benoit POULAIN — All rights reserved
+ Nodus 5.3.0 — © 2026 Benoit POULAIN — All rights reserved
 */
 .hero-task-title{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--space-3)}.hero-meta-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-3);margin:0}.hero-meta-grid dd{margin:0}.hero-meta-grid dd .select-trigger,.hero-meta-grid dd>[data-component]{width:100%}.hero-subtasks{flex:1 1 0;min-height:calc(var(--space-8) * 2);list-style:none;margin:0;padding:0;display:flex;flex-direction:column;overflow-y:auto;border-radius:var(--radius-sm)}.hero-subtask{display:flex;align-items:center;justify-content:space-between;gap:var(--space-2);min-height:var(--space-8)}.hero-subtask.is-done .checkbox-label{text-decoration:line-through;color:var(--color-fg-muted)}.hero-row-action{opacity:0}.hero-subtask:is(:hover,:focus-within) .hero-row-action{opacity:1}@media(hover:none){.hero-row-action{opacity:1}}@media(max-width:30rem){.hero-meta-grid{gap:var(--space-2)}}.hero-due-label{display:flex;align-items:center;gap:var(--space-2)}.hero-meta-grid :is(.date-picker,.date-picker-trigger-wrap,.date-picker-input){min-width:0;width:100%}
