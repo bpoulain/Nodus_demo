@@ -6,6 +6,6 @@
  \____// ____/  
       /_/       
 
- Nodus 6.0.0 — © 2026 Benoit POULAIN — All rights reserved
+ Nodus 6.1.0 — © 2026 Benoit POULAIN — All rights reserved
 */
-import{s}from"../../assets/stats-C_dpqdhc.js";import{s as t}from"../../assets/app-3D7HuKl9.js";import"../../assets/vendor-BZLte0r4.js";import"../../assets/nodus-CJ7GyA90.js";import"../../assets/card-AU56IvMO.js";t(s);
+import{s}from"../../assets/stats-b-aHR2iq.js";import{s as t}from"../../assets/app-b9Ik3oXH.js";import"../../assets/vendor-BZLte0r4.js";import"../../assets/nodus-BIowGT8N.js";import"../../assets/card-BlxVSU5e.js";t(s);
